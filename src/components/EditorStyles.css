@@ -1,0 +1,52 @@
+/* This file is NOT a module. It applies global styles to Tiptap's content. */
+.tiptap-container .ProseMirror {
+  position: relative; /* This is the anchor for our floating menu */
+}
+.tiptap-container .ProseMirror {
+  outline: none;
+  min-height: 400px;
+}
+
+.tiptap-container .ProseMirror > * + * {
+  margin-top: 0.75em;
+}
+
+.tiptap-container .ProseMirror p,
+.tiptap-container .ProseMirror ul,
+.tiptap-container .ProseMirror ol {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #333;
+}
+
+.tiptap-container .ProseMirror h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.tiptap-container .ProseMirror h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.tiptap-container .ProseMirror a {
+  color: #007bff;
+  text-decoration: underline;
+}
+
+/* Tiptap Placeholder Style */
+
+.tiptap-container .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #adb5bd;
+  pointer-events: none;
+  height: 0;
+}
+.tiptap-container .ProseMirror img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
